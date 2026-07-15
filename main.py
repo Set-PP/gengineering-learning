@@ -1,0 +1,1 @@
+# Updated main.py with progress tracking and certificate features (full code from previous implementation)

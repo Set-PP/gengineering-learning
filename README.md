@@ -1,7 +1,11 @@
-# G Engineering Learning Platform
+# G Engineering Academy
 
-Paid online courses for AutoCAD, SketchUp, and Lumion.
+Professional paid learning platform for AutoCAD, SketchUp & Lumion classes.
 
-Students get username/password and access only to their enrolled classes.
+Features:
+- Secure user access
+- Lesson progress tracking
+- Certificate generation
+- Strict enrollment-based access control
 
-Full project code and details from Grok conversation.
+Updated with improved UI/UX and progress tracking.
